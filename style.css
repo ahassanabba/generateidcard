@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    padding: 30px 15px;
+    color: #1d2939;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+h1, h2 {
+    text-align: center;
+    color: #12345a;
+}
+
+.subtitle {
+    text-align: center;
+    margin: 12px 0 25px;
+    color: #667085;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #12345a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+footer {
+  width: min(80%, 100px);
+  margin: 0 auto;
+  padding: 45px 0;
+}
+
+.error-message {
+    color: #b42318;
+    background: #fef3f2;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 6px;
+    display: none;
+}
+
+.error-message.show {
+    display: block;
+}
+
+.card-section {
+    margin-top: 30px;
+}
+
+.card-section[hidden] {
+    display: none;
+}
+
+.card-section h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.id-card {
+    max-width: 420px;
+    margin: auto;
+    border: 2px solid #12345a;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.card-header {
+    background: #12345a;
+    color: white;
+    text-align: center;
+    padding: 18px 10px;
+}
+
+.card-header h3 {
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.card-header p {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.card-body {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 15px;
+}
+
+.avatar {
+    width: 85px;
+    height: 95px;
+    background: #dbeafe;
+    color: #12345a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    border: 1px solid #12345a;
+}
+
+.student-details p {
+    margin-bottom: 12px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.card-footer {
+    background: #eaf0f8;
+    text-align: center;
+    padding: 10px;
+    color: #12345a;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.print-button {
+    margin-top: 18px;
+    background: #198754;
+}
+
+.print-button:hover {
+    background: #146c43;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .container {
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .container > h1,
+    .subtitle,
+    #studentForm,
+    #errorMessage,
+    .card-section h2,
+    .print-button {
+        display: none !important;
+    }
+
+    .card-section {
+        display: block !important;
+        margin: 0;
+    }
+
+    .id-card {
+        margin: 20px auto;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
+ 
+ 
